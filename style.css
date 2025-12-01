@@ -1,0 +1,170 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    margin: 10px;
+    /* background-image: url("Gemini_Generated_Image_6ocqf06ocqf06ocq.png");
+    background-size: cover; */
+    background-color: ivory;
+    border: 2px solid black;
+
+}
+
+h3 {
+    position: relative;
+    height: 100px;
+    width: 100px;
+    top: -950px;
+    left: 10px;
+}
+
+li {
+
+    border-radius: 50%;
+    padding-left: 100px;
+    padding-top: 100px;
+}
+
+a {
+    text-decoration: none;
+}
+
+#panhala {
+    border: 2px solid black;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    background-image: url("panhala-fort-01.jpg");
+    font-weight: bolder;
+
+}
+
+#rankala {
+    border: 2px solid black;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    background-image: url("rankala.jpg");
+    font-weight: bolder;
+    background-size: cover;
+    position: relative;
+    top: -205px;
+    left: 250px;
+}
+
+#newpalace {
+    border: 2px solid black;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    background-image: url("newpalace.jpg");
+    font-weight: bolder;
+    background-size: cover;
+    position: relative;
+    top: -405px;
+    left: 500px;
+}
+
+#jyotiba {
+    border: 2px solid black;
+    text-align: start;
+    height: 100px;
+    width: 100px;
+    background-image: url("jotiba.jpg");
+    font-weight: bolder;
+    background-size: cover;
+    position: relative;
+    top: -605px;
+    left: 750px;
+}
+
+#narsobawadi {
+    color: white;
+    border: 2px solid black;
+    text-align: start;
+    height: 105px;
+    width: 105px;
+    background-image: url("narsobawadi.jpg");
+    font-weight: bolder;
+    background-size: cover;
+    position: relative;
+    top: -550px;
+    left: 0%;
+
+}
+
+#rangana {
+    border: 2px solid black;
+    cursor: pointer;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    background-image: url("rangana.jpg");
+    font-weight: bolder;
+    background-size: cover;
+    position: relative;
+    top: -950px;
+    left: 250px;
+
+}
+
+#ambabai {
+    border: 2px solid black;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    background-image: url("mahalaxmi.jpg");
+    font-weight: bolder;
+    background-size: cover;
+    background-size: cover;
+    position: relative;
+    top: -750px;
+    left: 500px;
+}
+
+#small {
+
+    border-radius: 0%;
+    text-align: center;
+    position: relative;
+    height: 100px;
+    width: 100px;
+    top: -1097px;
+    left: -90px;
+
+    background-size: cover;
+}
+
+#meddium {
+    border-radius: 0%;
+    text-align: center;
+    position: relative;
+    height: 100px;
+    width: 100px;
+    position: relative;
+    height: 100px;
+    width: 100px;
+    top: -1297px;
+    left: 200px;
+}
+
+#large {
+    border-radius: 50%;
+    position: relative;
+    height: 100px;
+    width: 100px;
+    position: relative;
+    height: 100px;
+    width: 100px;
+    top: -1497px;
+    left: 500px;
+}
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#description{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+panhala:hover{
+    transform: scale(2,2)
+}
